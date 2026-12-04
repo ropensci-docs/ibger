@@ -1,0 +1,13 @@
+{
+  "commit": {
+    "commit": "e74bafe1e7728ce0dba40e34e082742a8e351c27",
+    "author": "André Leite <leite@de.ufpe.br>",
+    "time": "2026-12-04T18:13:23Z",
+    "files": 2,
+    "merge": false,
+    "message": "Add Hortênsia Nunes Braz de Oliveira as author\n\nCo-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>\n"
+  },
+  "repo": "https://github.com/ropensci/ibger",
+  "pkg": "ibger",
+  "time": "2026-12-04T19:56:24Z"
+}
